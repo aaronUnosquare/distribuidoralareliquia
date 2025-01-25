@@ -20,19 +20,26 @@
       href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@codolog/form@1.0.0/dist/form.min.css"
+    />
     <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/common.css" />
     <link rel="stylesheet" href="styles/main.css" />
   </head>
   <body>
     <!-- Navigation -->
-    <nav>
-      <div class="logoContainer">
-        <img src="" alt="logo" />
-      </div>
-      <div class="menuContainer" onclick="openMenu(this)">
-        <div class="bar1"></div>
-        <div class="bar2"></div>
-        <div class="bar3"></div>
+    <nav id="menu">
+      <div class="menu-content">
+        <div class="logoContainer">
+          <img src="" alt="logo" />
+        </div>
+        <div class="menuContainer menu-icon">
+          <div class="bar1"></div>
+          <div class="bar2"></div>
+          <div class="bar3"></div>
+        </div>
       </div>
     </nav>
 
@@ -40,22 +47,31 @@
     <div class="mobileMenu">
       <ul>
         <li>
-          <a href="index.html">Inicio</a>
+          <a href="#inicio" class="menu-item">Inicio</a>
         </li>
         <li>
-          <a href="about.html">Nosotros</a>
+          <a href="#acerca" class="menu-item">Nosotros</a>
         </li>
         <li>
-          <a href="services.html">Servicios</a>
+          <a href="#mision" class="menu-item">Misión</a>
         </li>
         <li>
-          <a href="contact.html">Contacto</a>
+          <a href="#vision" class="menu-item">Visión</a>
+        </li>
+        <li>
+          <a href="#servicios" class="menu-item">Servicios</a>
+        </li>
+        <li>
+          <a href="#productos" class="menu-item">Productos</a>
+        </li>
+        <li>
+          <a href="#contacto" class="menu-item">Contacto</a>
         </li>
       </ul>
     </div>
 
     <!-- Hero banner -->
-    <div class="hero-banner">
+    <div id="inicio" class="hero-banner">
       <div class="hero-text">
         <h1>Distribuidora la reliquia</h1>
         <p>
@@ -63,12 +79,12 @@
           proporcionando servicio directo con los clientes y con entregas a
           domicilio.
         </p>
-        <a href="#" class="button">Contáctanos</a>
+        <a href="#contacto" class="button">Contáctanos</a>
       </div>
     </div>
 
     <!-- About us -->
-    <div class="container about-us">
+    <div id="acerca" class="container about-us">
       <div>
         <img src="images/about-us.webp" alt="" />
       </div>
@@ -88,7 +104,7 @@
 
     <!-- Mission & Vision -->
     <div class="fullContainer">
-      <div class="mv-container mission">
+      <div id="mision" class="mv-container mission">
         <div>
           <h2>misión</h2>
           <p class="text-content">
@@ -102,7 +118,7 @@
           <img class="responsive-image" src="images/mission.webp" alt="" />
         </div>
       </div>
-      <div class="mv-container">
+      <div id="vision" class="mv-container">
         <div>
           <h2>visión</h2>
           <p class="text-content">
@@ -114,6 +130,383 @@
         </div>
         <div>
           <img class="responsive-image" src="images/vision.webp" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Our services -->
+    <div id="servicios" class="container">
+      <div>
+        <div>
+          <h2 class="center">Nuestros servicios</h2>
+          <p class="text-content center">
+            Distribuidora la Reliquia S.A. de C.V. Colabora con el desarrollo de
+            las empresas en Villahermosa ofreciendo y comercializando productos
+            a un precio competitivo con el nuevo modelo de servicio que se
+            merecen nuestros clientes, además brindamos servicio de
+            mantenimiento e infraestructura.
+          </p>
+        </div>
+        <div class="services-container">
+          <div class="service-card">
+            <img
+              class="img-service"
+              src="images/services/servicios-comerciales.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h3>Servicios comerciales</h3>
+            <p class="text-content">
+              Contamos con ejecutivo de ventas comerciales para brindarle
+              atención y asesoría personalizada.
+            </p>
+          </div>
+          <div class="service-card">
+            <img
+              class="img-service"
+              src="images/services/articulos-de-limpieza.webp"
+              alt="productos de limpieza"
+            />
+            <h3>Artículos de limpieza</h3>
+            <p class="text-content">Ofreciendo amplia gama de productos.</p>
+          </div>
+          <div class="service-card">
+            <img
+              class="img-service"
+              src="images/services/precio-marcas-competitivas.webp"
+              alt="marcas competitivas"
+            />
+            <h3>Precios y marcas competitivas</h3>
+            <p class="text-content">
+              Manejamos precio directo con distribuidores y cedis.
+            </p>
+          </div>
+          <div class="service-card">
+            <img
+              class="img-service"
+              src="images/services/capacitaciones-empresariales.webp"
+              alt="marcas competitivas"
+            />
+            <h3>Capacitaciones empresariales</h3>
+            <p class="text-content">
+              Agente capacitador externo de la STPS (certificados).
+            </p>
+          </div>
+          <div class="service-card">
+            <img
+              class="img-service"
+              src="images/services/equipo-seguridad-industrial.webp"
+              alt="marcas competitivas"
+            />
+            <h3>Equipo de seguridad industrial</h3>
+            <p class="text-content">
+              Botas, cascos, guantes, cubre nocas, overol, etc.
+            </p>
+          </div>
+          <div class="service-card">
+            <img
+              class="img-service"
+              src="images/services/servicio-transportacion.webp"
+              alt="marcas competitivas"
+            />
+            <h3>Servicios de transportación</h3>
+            <p class="text-content">
+              Transporte de personal, turístico, empresarial y particular.
+            </p>
+          </div>
+          <div class="service-card">
+            <img
+              class="img-service"
+              src="images/services/servicios-ti.webp"
+              alt="marcas competitivas"
+            />
+            <h3>Servicios de ti</h3>
+            <p class="text-content">
+              Reder, ciberseguridad, comunicaciones unificadas, control de
+              acceso, radiocomunicación, gps, etc.
+            </p>
+          </div>
+          <div class="service-card">
+            <img
+              class="img-service"
+              src="images/services/mas-servicios.webp"
+              alt="marcas competitivas"
+            />
+            <h3>Entre muchísimos más servicios</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Products -->
+    <div id="productos" class="fullContainer bg-blue-dark">
+      <div class="products-container">
+        <div class="products-header">
+          <h2 class="white">Nuestros productos</h2>
+          <p class="text-content white">
+            Contamos con una amplia variedad de productos donde destacamos en
+            diferentes ramas.
+          </p>
+        </div>
+        <div class="products-list">
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Material eléctrico</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Material de construcción</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Papelería y equipo de oficina</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Paneles solares</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Servicio de fumigación</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Publicidad y tecnologías</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Campañas gubernamentales</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Letreros luminosos entre otros</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Hospedaje, alimentación y servicios</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Renta de servicios sanitarios</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">
+              Instalación y mantenimiento de cámaras de seguridad
+            </h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Material y equipo de limpieza</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Material y equipo de limpieza</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Maquinaria y equipo de seguridad</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Equipos karcher</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Productos químicos industriales</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Lubricantes y aceites</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Comercio al por mayor de medicamentos</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Equipo médico</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Accesorios, llantas y refacciones</h4>
+          </div>
+          <div class="product-item bg-white">
+            <img
+              class="img-product"
+              src="images/products/material-electrico.webp"
+              alt="representa los servicios comerciales"
+            />
+            <h4 class="center">Equipos, material y accesorio de impresión</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact form -->
+    <div id="contacto" class="container">
+      <div class="form-map-container">
+        <h2>¡Contáctanos!</h2>
+        <div class="form-container">
+          <form action="#" method="post">
+            <div>
+              <label for="name" class="form">Nombre</label>
+              <input
+                class="form"
+                type="text"
+                name="name"
+                id="name"
+                placeholder="Introduzca su nombre completo"
+              />
+            </div>
+            <div class="input-two-columns">
+              <div>
+                <label for="name" class="form">Teléfono</label>
+                <input
+                  class="form"
+                  type="tel"
+                  name="name"
+                  id="name"
+                  placeholder="Introduzca su número de teléfono"
+                />
+              </div>
+              <div>
+                <label for="name" class="form">Correo electrónico</label>
+                <input
+                  class="form"
+                  type="email"
+                  name="name"
+                  id="name"
+                  placeholder="Introduzca su correo electrónico"
+                />
+              </div>
+            </div>
+            <div>
+              <label class="form">Mensaje</label>
+              <textarea
+                class="form"
+                placeholder="Introduzca su mensaje"
+              ></textarea>
+            </div>
+            <button type="submit" class="button">Enviar</button>
+          </form>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3794.0474464374133!2d-92.90705767859181!3d18.02300156711447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85edd879d174e9d1%3A0x7b4b8f175bf1e5be!2sAv%20M%C3%A1rtires%20de%20Cananea%20102%2C%20Centro%2C%2086017%20Villahermosa%2C%20Tab.!5e0!3m2!1ses-419!2smx!4v1737670406351!5m2!1ses-419!2smx"
+            width="100%"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="fullContainer bg-blue-dark">
+      <div class="container footer-container">
+        <div class="footer-contact">
+          <h3 class="center white">Distribuidora la reliquia</h3>
+          <ul>
+            <li>
+              <a
+                href="https://maps.app.goo.gl/MztGEhGzB9gcLVPq8"
+                target="_blank"
+                class="center"
+                >Mártires de cananea #102 A Col.<br />
+                Indeco, Ciudad Industrial,<br />
+                Villahermosa, Tabasco, C.P. 86017</a
+              >
+            </li>
+            <li>
+              <a href="tel:+529932354016">993 2354 016</a>
+            </li>
+            <li>
+              <a href="mailto:ventaslareliquia@gmail.com"
+                >ventaslareliquia@gmail.com</a
+              >
+            </li>
+          </ul>
         </div>
       </div>
     </div>
