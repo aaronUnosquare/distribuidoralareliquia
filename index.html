@@ -24,6 +24,9 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/@codolog/form@1.0.0/dist/form.min.css"
     />
+    <link rel="stylesheet" href="js/slick/slick.css" />
+    <link rel="stylesheet" href="js/slick/slick-theme.css" />
+
     <link rel="stylesheet" href="styles/reset.css" />
     <link rel="stylesheet" href="styles/common.css" />
     <link rel="stylesheet" href="styles/main.css" />
@@ -39,6 +42,32 @@
           <div class="bar1"></div>
           <div class="bar2"></div>
           <div class="bar3"></div>
+        </div>
+
+        <div class="menu-web">
+          <ul>
+            <li>
+              <a href="#inicio" class="item active">Inicio</a>
+            </li>
+            <li>
+              <a href="#acerca" class="item">Nosotros</a>
+            </li>
+            <li>
+              <a href="#mision" class="item">Misión</a>
+            </li>
+            <li>
+              <a href="#vision" class="item">Visión</a>
+            </li>
+            <li>
+              <a href="#servicios" class="item">Servicios</a>
+            </li>
+            <li>
+              <a href="#productos" class="item">Productos</a>
+            </li>
+            <li>
+              <a href="#contacto" class="item">Contacto</a>
+            </li>
+          </ul>
         </div>
       </div>
     </nav>
@@ -118,7 +147,7 @@
           <img class="responsive-image" src="images/mission.webp" alt="" />
         </div>
       </div>
-      <div id="vision" class="mv-container">
+      <div id="vision" class="mv-container vision">
         <div>
           <h2>visión</h2>
           <p class="text-content">
@@ -137,7 +166,7 @@
     <!-- Our services -->
     <div id="servicios" class="container">
       <div>
-        <div>
+        <div class="services-header">
           <h2 class="center">Nuestros servicios</h2>
           <p class="text-content center">
             Distribuidora la Reliquia S.A. de C.V. Colabora con el desarrollo de
@@ -483,7 +512,7 @@
     </div>
 
     <!-- Footer -->
-    <div class="fullContainer bg-blue-dark">
+    <div class="fullContainer footer bg-blue-dark">
       <div class="container footer-container">
         <div class="footer-contact">
           <h3 class="center white">Distribuidora la reliquia</h3>
@@ -511,6 +540,13 @@
       </div>
     </div>
 
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <script type="text/javascript" src="js/slick/slick.min.js"></script>
+    <script src="js/init.js"></script>
     <script src="js/menu.js"></script>
   </body>
 </html>

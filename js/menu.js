@@ -13,6 +13,15 @@ const init = () => {
   menuItem.forEach((item) => {
     item.addEventListener("click", () => openMenu(menuIcon));
   });
+
+  const items = document.querySelectorAll(".item");
+  items.forEach((item) => {
+    item.addEventListener("click", () => {
+      const activeitem = document.querySelector(".active");
+      activeitem.classList.toggle("active");
+      item.classList.toggle("active");
+    });
+  });
 };
 
 init();

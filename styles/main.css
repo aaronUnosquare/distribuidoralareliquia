@@ -59,14 +59,41 @@ input.form {
 
 textarea {
   min-height: 200px !important;
+  resize: none;
 }
 
 nav {
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
   background-color: #ffffff;
   position: fixed;
   top: 0;
   width: 100%;
   z-index: 2;
+}
+
+.slick-slide {
+  margin: 0 10px;
+}
+.slick-slider {
+  display: table !important;
+  table-layout: fixed !important;
+  margin: auto;
+  width: 90% !important;
+}
+
+.slick-initialized .slick-slide {
+  display: flex;
+}
+
+.menu-web {
+  display: none;
+}
+
+.active {
+  color: #ffffff !important;
+  background-color: var(--blueDark);
+  border-radius: 900px;
+  text-decoration: none;
 }
 
 .menu-content {
@@ -302,12 +329,14 @@ nav {
   flex-direction: column;
   border-radius: 10px;
   gap: 0.5rem;
+  justify-content: center;
   padding: 1rem;
-  min-height: 350px;
+  min-height: 340px;
   width: 100%;
 }
 
 .img-product {
+  object-fit: contain;
   width: 100%;
 }
 
@@ -399,9 +428,13 @@ nav {
     text-align: center;
   }
 
-  .service-card,
-  .product-item {
+  .service-card {
     max-width: 360px;
+  }
+
+  .product-item {
+    min-height: 322px;
+    max-width: 300px;
   }
 
   .product-item {
@@ -428,31 +461,131 @@ nav {
     padding: 7.5rem 2rem;
   }
 
+  .fullContainer {
+    padding: 7.5rem 1rem;
+  }
+
   .about-us {
     align-items: center;
     flex-direction: row;
   }
 
-  .about-us div {
+  .about-us div,
+  .mission div,
+  .vision div {
     width: 50%;
   }
 
-  .about-us img {
+  .about-us img,
+  .mission img,
+  .vision img {
     margin: auto;
     width: 90%;
+  }
+
+  .mission,
+  .vision {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+  .mission {
+    margin-bottom: 6rem;
+  }
+
+  .vision {
+    flex-direction: row-reverse;
+  }
+
+  .mv-container {
+    align-items: center;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .services-header {
+    margin: auto;
+    max-width: 1112px;
+  }
+
+  .form-container {
+    flex-direction: row;
+    gap: 2rem;
+  }
+  .form-container form,
+  .form-container iframe {
+    flex: 50%;
+  }
+
+  .footer,
+  .footer .container {
+    padding: 3rem 1rem !important;
+  }
+
+  .product-item {
+    max-width: 350px;
   }
 }
 
 @media screen and (min-width: 1440px) {
   .hero-banner {
-    height: 85%;
+    height: 100%;
   }
 
-  /* .about-us {
+  .hero-text h1 {
+    font-size: 4.5rem;
+    line-height: 4.75rem;
+  }
+
+  .mobileMenu,
+  .menu-icon {
+    display: none;
+  }
+
+  .menu-content {
+    align-items: center;
+    padding-top: 2.281rem;
+    padding-bottom: 2.281rem;
+    margin: auto;
+    width: 80%;
+  }
+
+  .menu-web {
+    display: flex;
+  }
+
+  .menu-web ul {
+    display: flex;
     flex-direction: row;
+    gap: 1rem;
+    padding: 0;
   }
 
-  .about-us div {
-    width: 50%;
-  } */
+  .menu-web ul li {
+    list-style: none;
+  }
+
+  .menu-web ul li a {
+    color: var(--dark-color);
+    font-family: var(--dmSans);
+    font-size: 1.125rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: all 0.5s ease-in-out;
+    padding: 0.75rem;
+  }
+
+  .menu-web ul li a:hover {
+    color: #ffffff;
+    background-color: var(--blueDark);
+    border-radius: 900px;
+    text-decoration: none;
+  }
+}
+
+@media screen and (min-width: 1536px) {
+  .menu-content {
+    width: 70%;
+  }
 }
