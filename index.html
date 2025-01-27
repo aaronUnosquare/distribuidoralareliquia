@@ -456,7 +456,7 @@
       <div class="form-map-container">
         <h2>¡Contáctanos!</h2>
         <div class="form-container">
-          <form action="#" method="post">
+          <form id="contactForm" novalidate="novalidate">
             <div>
               <label for="name" class="form">Nombre</label>
               <input
@@ -469,29 +469,31 @@
             </div>
             <div class="input-two-columns">
               <div>
-                <label for="name" class="form">Teléfono</label>
+                <label for="phone" class="form">Teléfono</label>
                 <input
                   class="form"
                   type="tel"
-                  name="name"
-                  id="name"
+                  name="phone"
+                  id="phone"
                   placeholder="Introduzca su número de teléfono"
                 />
               </div>
               <div>
-                <label for="name" class="form">Correo electrónico</label>
+                <label for="email" class="form">Correo electrónico</label>
                 <input
                   class="form"
                   type="email"
-                  name="name"
-                  id="name"
+                  name="email"
+                  id="email"
                   placeholder="Introduzca su correo electrónico"
                 />
               </div>
             </div>
             <div>
-              <label class="form">Mensaje</label>
+              <label class="message">Mensaje</label>
               <textarea
+                id="message"
+                name="message"
                 class="form"
                 placeholder="Introduzca su mensaje"
               ></textarea>
@@ -546,7 +548,10 @@
       crossorigin="anonymous"
     ></script>
     <script type="text/javascript" src="js/slick/slick.min.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="js/jqBootstrapValidation.js"></script>
     <script src="js/init.js"></script>
     <script src="js/menu.js"></script>
+    <script src="js/contact_me.js"></script>
   </body>
 </html>
