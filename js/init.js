@@ -1,4 +1,6 @@
 $(document).ready(function () {
+  AOS.init();
+
   $(".products-list").slick({
     autoplay: true,
     infinite: true,
