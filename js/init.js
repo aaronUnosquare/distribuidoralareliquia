@@ -15,7 +15,7 @@ $(document).ready(function () {
       {
         breakpoint: 768,
         settings: {
-          slidesToShow: 3,
+          slidesToShow: 2,
           slidesToScroll: 2,
           adaptiveHeight: true,
           mobileFirst: true,
@@ -26,7 +26,7 @@ $(document).ready(function () {
       {
         breakpoint: 1440,
         settings: {
-          slidesToShow: 4,
+          slidesToShow: 3,
           slidesToScroll: 3,
           adaptiveHeight: true,
           centerMode: true,

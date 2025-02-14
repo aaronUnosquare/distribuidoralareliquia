@@ -171,7 +171,7 @@ nav {
 }
 
 .hero-banner {
-  height: 50%;
+  height: 70%;
   width: 100%;
 
   background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
@@ -331,7 +331,7 @@ nav {
   gap: 0.5rem;
   justify-content: center;
   padding: 1rem;
-  min-height: 340px;
+  min-height: 407px;
   width: 100%;
 }
 
@@ -433,8 +433,8 @@ nav {
   }
 
   .product-item {
-    min-height: 322px;
-    max-width: 300px;
+    min-height: 411px;
+    max-width: 400px;
   }
 
   .product-item {
@@ -524,6 +524,7 @@ nav {
   }
 
   .product-item {
+    min-height: 466px;
     max-width: 350px;
   }
 }
@@ -587,5 +588,10 @@ nav {
 @media screen and (min-width: 1536px) {
   .menu-content {
     width: 70%;
+  }
+
+  .product-item {
+    min-height: 480px;
+    max-width: 400px;
   }
 }
