@@ -49,6 +49,14 @@ h4 {
   line-height: 2.25rem;
 }
 
+.logo {
+  width: 10%;
+}
+
+.logo-web {
+  display: none;
+}
+
 label {
   font-family: var(--sora);
 }
@@ -412,6 +420,10 @@ nav {
 }
 
 @media screen and (min-width: 768px) {
+  .logo {
+    width: 5%;
+  }
+
   .services-container,
   .products-list {
     align-items: normal;
@@ -443,6 +455,10 @@ nav {
 }
 
 @media screen and (min-width: 1200px) {
+  .logo {
+    width: 6%;
+  }
+
   .hero-text h1 {
     font-size: 3.875rem;
     line-height: 4.063rem;
@@ -530,6 +546,16 @@ nav {
 }
 
 @media screen and (min-width: 1440px) {
+  .logo {
+    display: none;
+  }
+
+  .logo-web {
+    display: block;
+    position: absolute;
+    width: 180px;
+  }
+
   .hero-banner {
     height: 100%;
   }
@@ -546,8 +572,8 @@ nav {
 
   .menu-content {
     align-items: center;
-    padding-top: 2.281rem;
-    padding-bottom: 2.281rem;
+    padding: 3.5rem 1rem;
+    position: relative;
     margin: auto;
     width: 80%;
   }
